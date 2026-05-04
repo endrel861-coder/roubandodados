@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <link rel="stylesheet" href="main.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> clash royale </title>
+</head>
+
+<body>
+
+
+    <header class="END" >
+
+        <div>
+            <img class="imgtopo" src="assents/img.png" alt="">
+        </div>
+
+
+
+
+        <div>
+            <nav>
+                <div class="teste" >
+                    <a href="#">Início</a>
+                    <a href="#">Sobre</a>
+                    <a href="#">Contato</a>
+                </div>
+            </nav>
+        </div>
+
+
+    </header>
+    <main>
+
+        <section>
+
+            <div>
+                <div>
+                    <H2> CLASH ROYALE </H2>
+                    <h4>INFORMAÇOES </h4>
+                    <p> Clash Royale é um jogo de estratégia em tempo real que combina cartas, defesa de torres e
+                        batalhas
+                        rápidas contra jogadores do mundo todo. Nele, os jogadores montam decks com diferentes tropas,
+                        feitiços e construções, buscando destruir as torres inimigas enquanto protegem as suas. Com
+                        mecânicas simples, mas que exigem habilidade e pensamento estratégico, o jogo se destaca pela
+                        competitividade, variedade de cartas e atualizações constantes, tornando cada partida dinâmica e
+                        desafiadora. </p>
+                </div>
+                <DIV>
+                   <div class="login-box">
+
+    <h3>Entrar</h3>
+
+    <div class="input-box">
+        <input type="email" required>
+        <label>Email</label>
+    </div>
+
+    <div class="input-box">
+        <input type="password" required>
+        <label>Senha</label>
+    </div>
+
+   <button onclick="login()">Entrar</button>
+
+</div>
+
+
+
+
+                </DIV>
+            </div>
+            <form  >
+
+
+
+                <img class="ENDREL"
+                    src="https://wallpapers.com/images/high/clash-royale-king-on-the-throne-nempygeoevv2tf9t.webp">
+
+            </form>
+            </DIV>
+
+        </section>
+
+
+
+    </main> 
+    <script>
+function login() {
+    let email = document.querySelector('input[type="email"]').value;
+    let senha = document.querySelector('input[type="password"]').value;
+
+    // 🔐 email e senha permitidos
+    let emailCorreto = "elizana@email.com";
+    let senhaCorreta = "123456";
+
+    if(email === emailCorreto && senha === senhaCorreta) {
+        window.location.href = "home.html";
+    } else {
+        alert("Email ou senha incorretos!");
+    }
+}
+</script>
+
+</body>
+
+</html>
